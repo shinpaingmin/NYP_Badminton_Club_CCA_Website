@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NYP Badminton CCA Club</title>
+    <link rel="icon" href="images/icon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  
+  <body>
+    <div class="max-container">
+      <!-- Navbar -->
+      <div id="overlay"></div>
+      <div id="mobile-menu" class="mobile-main-menu">
+          <ul class="list-unstyled">
+              <li><a href="index.html" class="text-decoration-none">Home</a></li>
+              <li><a href="about.html" class="text-decoration-none">About Us</a></li>
+              <li><a href="schedule.html" class="text-decoration-none">Training Schedule</a></li>
+              <li><a href="coaches.html" class="text-decoration-none">Coaches</a></li>
+              <li><a href="announcements.html" class="text-decoration-none">Announcements</a></li>
+              <li><a href="achievements.html" class="text-decoration-none">Achievements</a></li>
+              <li><a href="contactUs.html" class="text-decoration-none">Contact Us</a></li>
+              <li class="ms-5"><a href="joinUs.html" class="text-decoration-none btn btn-dark text-white px-3 py-2">Join Us</a></li>
+          </ul>
+      </div>
+      <nav class="desktop-main-menu navBar" id="navbar">
+        <a href="index.html" class="logo">
+          <img src="images/logo.png" alt="logo" class="w-100 h-100 object-fit-cover">
+        </a>
+        <div class="nav-container">
+          <ul class="d-flex list-unstyled align-items-center">
+            <li class="ms-5"><a href="index.html" class="text-decoration-none ">Home</a></li>
+            <li class="ms-5"><a href="about.html" class="text-decoration-none ">About Us</a></li>
+            <li class="ms-5 dropdown">
+              <a class="text-decoration-none ">Training <i class="fa-solid fa-chevron-down dropdown-arrow"></i></a>
+              <ul class="list-unstyled dropdownMenu">
+                <li><a href="schedule.html" class="text-decoration-none ">Schedule</a></li>
+                <li><a href="coaches.html" class="text-decoration-none ">Coaches</a></li>
+              </ul>
+            </li>
+            <li class="ms-5 dropdown">
+              <a class="text-decoration-none ">News <i class="fa-solid fa-chevron-down dropdown-arrow"></i></a>
+              <ul class="list-unstyled dropdownMenu">
+                <li><a href="announcements.html" class="text-decoration-none ">Announcements</a></li>
+                <li><a href="achievements.html" class="text-decoration-none ">Achievements</a></li>
+              </ul>
+            </li>
+            <li class="ms-5"><a href="contactUs.html" class="text-decoration-none ">Contact Us</a></li>
+            <li class="ms-5"><a href="joinUs.html" class="text-decoration-none btn btn-dark text-white px-3 py-2">Join Us</a></li>
+          </ul>
+        </div>
+      </nav>
+      <div style="width: 100%; height: 100px; z-index: 9;" class="position-fixed top-0 left-0 mobile-navbar"></div>
+      <a href="index.html" style="width: 120px; height: auto; position: fixed; top: 20px; left: 20px; z-index: 9;">
+          <img src="images/white-logo.png" alt="logo" class="w-100 h-100 object-fit-cover">
+      </a>
+      <!-- Hamburger Menu -->
+      <button id="menu-btn" class="hamburger" type="button">
+          <span class="hamburger-top"></span>
+          <span class="hamburger-middle"></span>
+          <span class="hamburger-bottom"></span>
+      </button>
+
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="hero-overlay">
+          <div class="hero-content text-light">
+            <h1 class="display-4 fw-bold">Join NYP Badminton Club</h1>
+            <p class="lead">Train hard, play smart, and be part of a winning team.</p>
+            <a href="joinUs.html" class="btn btn-primary btn-lg mt-3">Join Us Now</a>
+          </div>
+        </div>
+      </section>
+
+  
+      <!-- Desc -->
+      <section class="description ">
+        <header class="text-center mt-5">
+          <h1 class="section-title">Welcome to our NYP badminton club!</h1>
+          <p class="section-subtitle text-muted">The place where heroes are born.</p>
+        </header>
+
+        <p class="w-75 m-auto lh-lg" style="font-size: 1.1rem; text-align: justify;">
+        NYP Badminton unites passionate players from various schools, creating a vibrant community centred around the sport. Through structured training sessions and a competitive yet supportive environment, members enhance their skills, build resilience, and develop strong teamwork. Whether playing singles or doubles, they are encouraged to challenge themselves, grow in character, and cultivate a spirit of sportsmanship and collaboration.
+        </p>
+      </section>
+
+      <!-- club Highlights  -->
+    <section id="club-highlights" class="highlights-section py-5 mt-5 ">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="section-title">Club Highlights</h2>
+            <p class="section-subtitle text-muted">Moments that made our club proud and memorable</p>
+          </div>
+
+          <div class="row g-4">
+            <!-- Highlight 1 -->
+            <div class="col-md-4">
+              <div class="highlight-card text-center">
+                <div class="highlight-icon">🏆</div>
+                <h4>2024 Inter-School Champions</h4>
+                <p>We secured 1st place in the National School Badminton League after months of training.</p>
+              </div>
+            </div>
+
+            <!-- Highlight 2 -->
+            <div class="col-md-4">
+              <div class="highlight-card text-center">
+                <div class="highlight-icon">🎉</div>
+                <h4>Club Bonding Retreat</h4>
+                <p>A fun overnight retreat that brought our team closer, filled with games and reflection.</p>
+              </div>
+            </div>
+
+            <!-- Highlight 3 -->
+            <div class="col-md-4">
+              <div class="highlight-card text-center">
+                <div class="highlight-icon">💪</div>
+                <h4>Doubles Training Camp</h4>
+                <p>Specialised coaching sessions focused on doubles tactics, movement, and synergy.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Training Schedule -->
+
+      <section class="section mt-100 " id="schedule">
+        <div class="container">
+          <h2 class="section-title text-center mb-4">Training Schedule</h2>
+
+          <div class="table-wrapper table-responsive">
+            <table class="elegant-table">
+              <thead>
+                <tr>
+                  <th class="py-4">Day</th>
+                  <th class="py-4">Time</th>
+                  <th class="py-4">Venue</th>
+                  <th class="py-4">Activity Focus</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="py-4">Wednesday</td>
+                  <td class="py-4">3:00 PM – 5:00 PM</td>
+                  <td class="py-4">Indoor Sports Hall</td>
+                  <td class="py-4">Skills Training & Footwork</td>
+                </tr>
+                <tr>
+                  <td class="py-4">Friday</td>
+                  <td class="py-4">3:30 PM – 5:30 PM</td>
+                  <td class="py-4">Outdoor Court</td>
+                  <td class="py-4">Match Play & Strategy Practice</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="text-center mt-4">
+            <a href="schedule.html" class="btn-slim">View Full Weekly Plan</a>
+          </div>
+        </div>
+      </section>  
+
+      <!-- Call to action  -->
+       <section class="section join-us mt-100 " id="join">
+        <div class="container text-center">
+          <h2 class="section-title">Ready to Join the Team?</h2>
+
+          <p class="join-text">
+            Whether you're a complete beginner or a seasoned player, our club welcomes all who are passionate about growth, teamwork, and having fun.  
+            Come train with us, build your confidence, and be part of something exciting.
+          </p>
+
+          <a href="joinUs.html" class="btn-join">Sign Up Now</a>
+
+          <blockquote class="testimonial">
+            “I joined with zero experience. Now I’ve grown not just as a player, but as a person.”  
+            <span>– Aiman, Sec 3 Vice-Captain</span>
+          </blockquote>
+        </div>
+      </section>
+
+      <!-- Events section  -->
+      <section class="events-section mt-50 " id="events">
+        <div class="container">
+          <h2 class="section-title text-center mb-md-5 ">Upcoming Events</h2>
+
+          <div class="timeline-wrapper ">
+            <div class="timeline-line">
+
+              <!-- Event 1 -->
+              <div class="event-row left">
+                <div class="timeline-dot"></div>
+                <!-- <div class="event-icon">📅</div> -->
+                <div class="event-box py-5 ">
+                  <h4>20 Sep 2025</h4>
+                  <h3>Intra-School Games</h3>
+                  <p class="mt-3">📍 Indoor Hall — Friendly class vs class matches. Compete for the top spot!</p>
+                </div>
+              </div>
+
+              <!-- Event 2 -->
+              <div class="event-row right">
+                <div class="timeline-dot"></div>
+                <!-- <div class="event-icon">🤝</div> -->
+                <div class="event-box py-5">
+                  <h4>27 Sep 2025</h4>
+                  <h3>CCA Bonding Day</h3>
+                  <p class="mt-3">📍 West Coast Park — A day of laughter, teamwork and outdoor challenges.</p>
+                </div>
+              </div>
+
+              <!-- Event 3 -->
+              <div class="event-row left">
+                <div class="timeline-dot"></div>
+                <!-- <div class="event-icon">📝</div> -->
+                <div class="event-box py-5">
+                  <h4>4 Oct 2025</h4>
+                  <h3>Recruitment Tryouts</h3>
+                  <p class="mt-3">📍 Indoor Court A — Open for Sec 1–2. Experience our training sessions first-hand.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- gallery section  -->
+      <section id="gallery" class="custom-carousel-section ">
+        <div class="container">
+          <h2 class="section-title">Gallery</h2>
+          <p class="section-subtitle text-muted">A glimpse into our CCA life — training, tournaments, and team bonding.</p>
+
+          <div class="carousel-container">
+            <div class="carousel-track" id="carouselTrack">
+              <!-- Slide Group 1 -->
+              <div class="carousel-slide gallery">
+                <img src="images/gallery1.jpg" alt="Team photo">
+                <img src="images/gallery2.jpeg" alt="Match day">
+              </div>
+              <!-- Slide Group 2 -->
+              <div class="carousel-slide gallery">
+                <img src="images/gallery3.jpg" alt="Warm up session">
+                <img src="images/gallery4.jpg" alt="Team bonding activity">
+              </div>
+              <!-- Slide Group 2 -->
+              <div class="carousel-slide gallery">
+                <img src="images/gallery5.jpg" alt="Tournament highlights">
+                <img src="images/gallery6.jpg" alt="Training session">
+              </div>
+            </div>
+
+            <!-- Arrows -->
+            <button class="carousel-btn prev" onclick="moveSlide(-1)">&#10094;</button>
+            <button class="carousel-btn next" onclick="moveSlide(1)">&#10095;</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ section -->
+      <section id="faq" class="faq-section py-5 bg-light mt-50 ">
+        <div class="container">
+          <h2 class="text-center mb-4 section-title">Frequently Asked Questions</h2>
+          <p class="text-center text-muted mb-4 section-subtitle">Find answers to common questions about our badminton club.</p>
+
+          <div class="accordion" id="faqAccordion">
+
+            <!-- FAQ 1 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingOne">
+                <button class="accordion-button collapsed py-4" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                  Who can join the badminton club?
+                </button>
+              </h2>
+              <div id="collapseOne" class="accordion-collapse collapse " data-bs-parent="#faqAccordion">
+                <div class="accordion-body py-4">
+                  Any student with interest or passion in badminton is welcome!
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingTwo">
+                <button class="accordion-button collapsed py-4" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                  Do I need to be good at badminton?
+                </button>
+              </h2>
+              <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body py-4">
+                  Not at all! All skill levels are welcome, and our coach will help you grow.
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingThree">
+                <button class="accordion-button collapsed py-4" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                  What should I bring to training?
+                </button>
+              </h2>
+              <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body py-4">
+                  Just bring your enthusiasm and a water bottle! We provide the rest.
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingFour">
+                <button class="accordion-button collapsed py-4" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour">
+                  Do I need to be good at badminton?
+                </button>
+              </h2>
+              <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body py-4">
+                  Not at all! All skill levels are welcome, and our coach will help you grow.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+      <!-- Footer  -->
+      <footer class="bg-dark text-light pt-5 pb-4 mt-100">
+        <div class="container">
+          <div class="row g-4">
+
+            <!-- Tagline Section -->
+            <div class="col-md-4">
+              <h5 class="fw-bold mb-4">Follow Us on Social Media!</h5>
+              <div class="d-flex ">
+                <div style="width: 45px; height: 45px; overflow: hidden;" class="me-3">
+                  <a href="https://www.instagram.com/" target="_blank"><img src="images/media1.png" alt="instagram" class="object-fit-contain w-100 h-100"></a>
+                </div>
+                 <div style="width: 45px; height: 45px; overflow: hidden;" class="me-3">
+                  <a href="https://www.pinterest.com/" target="_blank"><img src="images/media2.png" alt="pinterest" class="object-fit-contain w-100 h-100"></a>
+                </div>
+                <div style="width: 45px; height: 45px; overflow: hidden;" class="me-3">
+                  <a href="https://www.tiktok.com/" target="_blank"><img src="images/media3.png" alt="tiktok" class="object-fit-contain w-100 h-100"></a>
+                </div>
+                <div style="width: 45px; height: 45px; overflow: hidden;" class="me-3">
+                  <a href="https://www.youtube.com/" target="_blank"><img src="images/media4.png" alt="youtube" class="object-fit-contain w-100 h-100"></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-md-4">
+              <h6 class="fw-bold mb-3">Useful Links</h6>
+              <ul class="list-unstyled">
+                <li><a href="index.html" class="footer-link">Home</a></li>
+                <li><a href="about.html" class="footer-link">About Us</a></li>
+                <li><a href="joinUs.html" class="footer-link">Join Us</a></li>
+                <li><a href="contactUs.html" class="footer-link">Contact Us</a></li>
+              </ul>
+            </div>
+
+            <!-- Training Links -->
+            <div class="col-md-4">
+              <h6 class="fw-bold mb-3">Training</h6>
+              <ul class="list-unstyled">
+                <li><a href="schedule.html" class="footer-link">Schedule</a></li>
+                <li><a href="coaches.html" class="footer-link">Coaches</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Divider -->
+          <hr class="border-secondary mt-4">
+
+          <!-- Bottom Note -->
+          <div class="text-center small ">
+            © 2025 NYP Badminton CCA Club
+          </div>
+        </div>
+      </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <script type="text/javascript">
+      // For sticky mobile navbar
+      window.addEventListener("scroll", function() {
+          const mobileNavbar = this.document.getElementsByClassName("mobile-navbar");
+          if(window.scrollY > 0) {
+              mobileNavbar[0].classList.add("bg-dark");
+          } else{
+              mobileNavbar[0].classList.remove("bg-dark");
+          }
+      });
+
+      // For carousel functionality
+      let currentSlide = 0;
+      const slides = document.querySelectorAll('.carousel-slide');
+      const track = document.getElementById('carouselTrack');
+
+      function moveSlide(direction) {
+        currentSlide += direction;
+        if (currentSlide < 0) currentSlide = slides.length - 1;
+        if (currentSlide >= slides.length) currentSlide = 0;
+        const offset = -currentSlide * 100;
+        track.style.transform = `translateX(${offset}%)`;
+      }
+    </script>
+  </body>
+</html>

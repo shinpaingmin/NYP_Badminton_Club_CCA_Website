@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NYP Badminton CCA Club</title>
+    <link rel="icon" href="images/icon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  
+  <body>
+    <div class="max-container">
+      <!-- Navbar -->
+      <div id="overlay"></div>
+      <div id="mobile-menu" class="mobile-main-menu">
+          <ul class="list-unstyled">
+              <li><a href="index.html" class="text-decoration-none">Home</a></li>
+              <li><a href="about.html" class="text-decoration-none">About Us</a></li>
+              <li><a href="schedule.html" class="text-decoration-none">Training Schedule</a></li>
+              <li><a href="coaches.html" class="text-decoration-none">Coaches</a></li>
+              <li><a href="announcements.html" class="text-decoration-none">Announcements</a></li>
+              <li><a href="achievements.html" class="text-decoration-none">Achievements</a></li>
+              <li><a href="contactUs.html" class="text-decoration-none">Contact Us</a></li>
+              <li class="ms-5"><a href="joinUs.html" class="text-decoration-none btn btn-dark text-white px-3 py-2">Join Us</a></li>
+          </ul>
+      </div>
+      <nav class="desktop-main-menu navBar" id="navbar">
+        <a href="index.html" class="logo">
+          <img src="images/logo.png" alt="logo" class="w-100 h-100 object-fit-cover">
+        </a>
+        <div class="nav-container">
+          <ul class="d-flex list-unstyled align-items-center">
+            <li class="ms-5"><a href="index.html" class="text-decoration-none ">Home</a></li>
+            <li class="ms-5"><a href="about.html" class="text-decoration-none ">About Us</a></li>
+            <li class="ms-5 dropdown">
+              <a class="text-decoration-none ">Training <i class="fa-solid fa-chevron-down dropdown-arrow"></i></a>
+              <ul class="list-unstyled dropdownMenu">
+                <li><a href="schedule.html" class="text-decoration-none ">Schedule</a></li>
+                <li><a href="coaches.html" class="text-decoration-none ">Coaches</a></li>
+              </ul>
+            </li>
+            <li class="ms-5 dropdown">
+              <a class="text-decoration-none ">News <i class="fa-solid fa-chevron-down dropdown-arrow"></i></a>
+              <ul class="list-unstyled dropdownMenu">
+                <li><a href="announcements.html" class="text-decoration-none ">Announcements</a></li>
+                <li><a href="achievements.html" class="text-decoration-none ">Achievements</a></li>
+              </ul>
+            </li>
+            <li class="ms-5"><a href="contactUs.html" class="text-decoration-none ">Contact Us</a></li>
+            <li class="ms-5"><a href="joinUs.html" class="text-decoration-none btn btn-dark text-white px-3 py-2">Join Us</a></li>
+          </ul>
+        </div>
+      </nav>
+      <div style="width: 100%; height: 100px; z-index: 9;" class="position-sticky top-0 left-0 bg-dark mobile-navbar"></div>
+      <a href="index.html" style="width: 120px; height: auto; position: fixed; top: 20px; left: 20px; z-index: 9;">
+          <img src="images/white-logo.png" alt="logo" class="w-100 h-100 object-fit-cover">
+      </a>
+      <!-- Hamburger Menu -->
+      <button id="menu-btn" class="hamburger" type="button">
+          <span class="hamburger-top"></span>
+          <span class="hamburger-middle"></span>
+          <span class="hamburger-bottom"></span>
+      </button>
+
+        <section class="py-5 text-center bg-light">
+        <div class="container">
+            <h1 class="fw-bold mb-2">Club Achievements</h1>
+            <p class="text-muted mb-0">A record of our competitions, milestones, and proud moments.</p>
+        </div>
+        </section>
+
+        <!-- Filters  -->
+        <section class="py-4">
+        <div class="container">
+            <div class="row g-3 align-items-center">
+            <div class="col-md-3">
+                <label class="form-label small text-muted mb-1">Year</label>
+                <select id="filterYear" class="form-select">
+                <option value="">All Years</option>
+                <option>2025</option>
+                <option>2024</option>
+                <option>2023</option>
+                </select>
+            </div>
+            <div class="col-md-3">
+                <label class="form-label small text-muted mb-1">Type</label>
+                <select id="filterType" class="form-select">
+                <option value="">All Types</option>
+                <option value="Team">Team</option>
+                <option value="Singles">Singles</option>
+                <option value="Doubles">Doubles</option>
+                <option value="Special">Special</option>
+                </select>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label small text-muted mb-1">Search (event / player / notes)</label>
+                <input id="filterSearch" type="text" class="form-control" placeholder="e.g., Inter‑School, Chloe, District">
+            </div>
+            </div>
+        </div>
+        </section>
+
+        <!-- Achievements Table -->
+        <section class="py-4">
+        <div class="container">
+            <div class="table-responsive">
+            <table class="table annc-table align-middle" id="achievementsTable">
+                <thead>
+                <tr>
+                    <th class="py-4">Year</th>
+                    <th class="py-3">Event</th>
+                    <th class="py-3">Type</th>
+                    <th class="py-3">Result</th>
+                    <th class="py-3">Team / Player</th>
+                    <th class="py-3">Notes</th>
+                </tr>
+                </thead>
+                <tbody>
+                <!-- 2025 -->
+                <tr data-year="2025" data-type="Team">
+                    <td class="py-3">2025</td>
+                    <td class="py-3">National Schools Zonal Finals</td>
+                    <td class="py-3">Team</td>
+                    <td class="py-3"><span class="badge bg-success">Champions</span></td>
+                    <td class="py-3">B Division Boys</td>
+                    <td class="py-3">Won 3–2 in finals; decisive doubles rubber.</td>
+                </tr>
+                <tr data-year="2025" data-type="Singles">
+                    <td class="py-3">2025</td>
+                    <td class="py-3">Inter‑School Open</td>
+                    <td class="py-3">Singles</td>
+                    <td class="py-3"><span class="badge bg-secondary">Runner‑Up</span></td>
+                    <td class="py-3">Chloe Lim</td>
+                    <td class="py-3">Five‑match streak to the finals.</td>
+                </tr>
+                <tr data-year="2025" data-type="Doubles">
+                    <td class="py-3">2025</td>
+                    <td class="py-3">District Invitational</td>
+                    <td class="py-3">Doubles</td>
+                    <td class="py-3"><span class="badge bg-warning text-dark">Semi‑Finalists</span></td>
+                    <td class="py-3">Ryan Goh & Marcus Lee</td>
+                    <td class="py-3">Lost narrowly 20–22 in rubber game.</td>
+                </tr>
+
+                <!-- 2024 -->
+                <tr data-year="2024" data-type="Team">
+                    <td class="py-3">2024</td>
+                    <td class="py-3">District League</td>
+                    <td class="py-3">Team</td>
+                    <td class="py-3"><span class="badge bg-success">Champions</span></td>
+                    <td class="py-3">Girls Team</td>
+                    <td class="py-3">Undefeated season at home.</td>
+                </tr>
+                <tr data-year="2024" data-type="Singles">
+                    <td class="py-3">2024</td>
+                    <td class="py-3">Junior Classic</td>
+                    <td class="py-3">Singles</td>
+                    <td class="py-3"><span class="badge bg-success">Gold</span></td>
+                    <td class="py-3">Ethan Tan</td>
+                    <td class="py-3">Straight‑sets across all rounds.</td>
+                </tr>
+                <tr data-year="2024" data-type="Special">
+                    <td class="py-3">2024</td>
+                    <td class="py-3">Community Outreach Award</td>
+                    <td class="py-3">Special</td>
+                    <td class="py-3"><span class="badge bg-info text-dark">Awarded</span></td>
+                    <td class="py-3">Club</td>
+                    <td class="py-3">Hosted a clinic for 50+ primary students.</td>
+                </tr>
+
+                <!-- 2023 -->
+                <tr data-year="2023" data-type="Doubles">
+                    <td class="py-3">2023</td>
+                    <td class="py-3">Regional Qualifiers</td>
+                    <td class="py-3">Doubles</td>
+                    <td class="py-3"><span class="badge bg-secondary">Runner‑Up</span></td>
+                    <td class="py-3">Amir & Wei Jie</td>
+                    <td class="py-3">Breakthrough year for the pair.</td>
+                </tr>
+                <tr data-year="2023" data-type="Team">
+                    <td class="py-3">2023</td>
+                    <td class="py-3">School Games</td>
+                    <td class="py-3">Team</td>
+                    <td class="py-3"><span class="badge bg-warning text-dark">3rd Place</span></td>
+                    <td class="py-3">Mixed Team</td>
+                    <td class="py-3">Bronze after a 3–1 play‑off.</td>
+                </tr>
+                </tbody>
+            </table>
+            </div>
+            <p class="small text-muted mt-2">Tip: filter by year/type or search for a player, event, or keyword.</p>
+        </div>
+        </section>
+
+
+      <!-- Footer  -->
+      <footer class="bg-dark text-light pt-5 pb-4 mt-100">
+        <div class="container">
+          <div class="row g-4">
+
+            <!-- Tagline Section -->
+            <div class="col-md-4">
+              <h5 class="fw-bold mb-4">Follow Us on Social Media!</h5>
+              <div class="d-flex ">
+                <div style="width: 45px; height: 45px; overflow: hidden;" class="me-3">
+                  <a href="https://www.instagram.com/" target="_blank"><img src="images/media1.png" alt="instagram" class="object-fit-contain w-100 h-100"></a>
+                </div>
+                 <div style="width: 45px; height: 45px; overflow: hidden;" class="me-3">
+                  <a href="https://www.pinterest.com/" target="_blank"><img src="images/media2.png" alt="pinterest" class="object-fit-contain w-100 h-100"></a>
+                </div>
+                <div style="width: 45px; height: 45px; overflow: hidden;" class="me-3">
+                  <a href="https://www.tiktok.com/" target="_blank"><img src="images/media3.png" alt="tiktok" class="object-fit-contain w-100 h-100"></a>
+                </div>
+                <div style="width: 45px; height: 45px; overflow: hidden;" class="me-3">
+                  <a href="https://www.youtube.com/" target="_blank"><img src="images/media4.png" alt="youtube" class="object-fit-contain w-100 h-100"></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-md-4">
+              <h6 class="fw-bold mb-3">Useful Links</h6>
+              <ul class="list-unstyled">
+                <li><a href="index.html" class="footer-link">Home</a></li>
+                <li><a href="about.html" class="footer-link">About Us</a></li>
+                <li><a href="joinUs.html" class="footer-link">Join Us</a></li>
+                <li><a href="contactUs.html" class="footer-link">Contact Us</a></li>
+              </ul>
+            </div>
+
+            <!-- Training Links -->
+            <div class="col-md-4">
+              <h6 class="fw-bold mb-3">Training</h6>
+              <ul class="list-unstyled">
+                <li><a href="schedule.html" class="footer-link">Schedule</a></li>
+                <li><a href="coaches.html" class="footer-link">Coaches</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Divider -->
+          <hr class="border-secondary mt-4">
+
+          <!-- Bottom Note -->
+          <div class="text-center small ">
+            © 2025 NYP Badminton CCA Club
+          </div>
+        </div>
+      </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+        // Filter functionality for achievements table
+        const yearSel   = document.getElementById('filterYear');
+        const typeSel   = document.getElementById('filterType');
+        const searchInp = document.getElementById('filterSearch');
+        const rows      = Array.from(document.querySelectorAll('#achievementsTable tbody tr'));
+
+        function applyFilters() {
+            const year = yearSel.value.trim();
+            const type = typeSel.value.trim().toLowerCase();
+            const q    = searchInp.value.trim().toLowerCase();
+
+            rows.forEach(tr => {
+            const rowYear = tr.dataset.year || '';
+            const rowType = (tr.dataset.type || '').toLowerCase();
+            const text    = tr.innerText.toLowerCase();
+
+            const matchYear = !year || rowYear === year;
+            const matchType = !type || rowType === type;
+            const matchText = !q    || text.includes(q);
+
+            tr.style.display = (matchYear && matchType && matchText) ? '' : 'none';
+            });
+        }
+
+        [yearSel, typeSel, searchInp].forEach(el => el.addEventListener('input', applyFilters));
+    </script>
+  </body>
+</html>

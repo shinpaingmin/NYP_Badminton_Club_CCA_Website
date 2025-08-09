@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Coaches - NYP Badminton CCA Club</title>
+    <link rel="icon" href="images/icon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+    <div class="max-container">
+      <!-- Navbar -->
+      <div id="overlay"></div>
+      <div id="mobile-menu" class="mobile-main-menu">
+          <ul class="list-unstyled">
+              <li><a href="index.html" class="text-decoration-none">Home</a></li>
+              <li><a href="about.html" class="text-decoration-none">About Us</a></li>
+              <li><a href="schedule.html" class="text-decoration-none">Training Schedule</a></li>
+              <li><a href="coaches.html" class="text-decoration-none">Coaches</a></li>
+              <li><a href="announcements.html" class="text-decoration-none">Announcements</a></li>
+              <li><a href="achievements.html" class="text-decoration-none">Achievements</a></li>
+              <li><a href="contactUs.html" class="text-decoration-none">Contact Us</a></li>
+              <li class="ms-5"><a href="joinUs.html" class="text-decoration-none btn btn-dark text-white px-3 py-2">Join Us</a></li>
+          </ul>
+      </div>
+      <nav class="desktop-main-menu navBar" id="navbar">
+        <a href="index.html" class="logo">
+          <img src="images/logo.png" alt="logo" class="w-100 h-100 object-fit-cover">
+        </a>
+        <div class="nav-container">
+          <ul class="d-flex list-unstyled align-items-center">
+            <li class="ms-5"><a href="index.html" class="text-decoration-none ">Home</a></li>
+            <li class="ms-5"><a href="about.html" class="text-decoration-none ">About Us</a></li>
+            <li class="ms-5 dropdown">
+              <a class="text-decoration-none ">Training <i class="fa-solid fa-chevron-down dropdown-arrow"></i></a>
+              <ul class="list-unstyled dropdownMenu">
+                <li><a href="schedule.html" class="text-decoration-none ">Schedule</a></li>
+                <li><a href="coaches.html" class="text-decoration-none ">Coaches</a></li>
+              </ul>
+            </li>
+            <li class="ms-5 dropdown">
+              <a class="text-decoration-none ">News <i class="fa-solid fa-chevron-down dropdown-arrow"></i></a>
+              <ul class="list-unstyled dropdownMenu">
+                <li><a href="announcements.html" class="text-decoration-none ">Announcements</a></li>
+                <li><a href="achievements.html" class="text-decoration-none ">Achievements</a></li>
+              </ul>
+            </li>
+            <li class="ms-5"><a href="contactUs.html" class="text-decoration-none ">Contact Us</a></li>
+            <li class="ms-5"><a href="joinUs.html" class="text-decoration-none btn btn-dark text-white px-3 py-2">Join Us</a></li>
+          </ul>
+        </div>
+      </nav>
+      <div style="width: 100%; height: 100px; z-index: 9;" class="position-sticky top-0 left-0 bg-dark mobile-navbar"></div>
+      <a href="index.html" style="width: 120px; height: auto; position: fixed; top: 20px; left: 20px; z-index: 9;">
+          <img src="images/white-logo.png" alt="logo" class="w-100 h-100 object-fit-cover">
+      </a>
+      <!-- Hamburger Menu -->
+      <button id="menu-btn" class="hamburger" type="button">
+          <span class="hamburger-top"></span>
+          <span class="hamburger-middle"></span>
+          <span class="hamburger-bottom"></span>
+      </button>
+
+      <section class="coach-hero-section py-5 text-center">
+      <div class="container">
+        <h1 class="page-title">Our Coaches</h1>
+        <p class="lead text-muted">Meet the mentors who guide, inspire, and strengthen our club.</p>
+      </div>
+      </section>
+      <section class="coaches-section ">
+      <div class="container">
+        <div class="row g-4">
+          
+          <!-- Coach 1 -->
+          <div class="col-md-4 text-center">
+            <div class="coach-card d-flex flex-column align-items-center">
+              <div class="img-container">
+                <img src="images/coach1.jpg" alt="Coach" class="team-img">
+              </div>
+              <h4>Mr. Tan Wei Ming</h4>
+              <p class="coach-role">Head Coach</p>
+              <p class="coach-bio">
+                A certified badminton coach with over 10 years of experience. Passionate about developing student-athletes with discipline and heart.
+              </p>
+            </div>
+          </div>
+
+          <!-- Coach 2 -->
+          <div class="col-md-4 text-center">
+            <div class="coach-card d-flex flex-column align-items-center">
+              <div class="img-container">
+                <img src="images/coach2.jpg" alt="Coach" class="coach-img">
+              </div>
+              <h4>Ms. Jennifer</h4>
+              <p class="coach-role">Assistant Coach</p>
+              <p class="coach-bio">
+                Former school team captain. Supports new members with warm energy and beginner-focused guidance.
+              </p>
+            </div>
+          </div>
+
+          <!-- Add more coaches as needed -->
+
+        </div>
+      </div>
+      </section>
+
+
+      <!-- Footer  -->
+      <footer class="bg-dark text-light pt-5 pb-4 mt-100">
+        <div class="container">
+          <div class="row g-4">
+
+            <!-- Tagline Section -->
+            <div class="col-md-4">
+              <h5 class="fw-bold mb-4">Follow Us on Social Media!</h5>
+              <div class="d-flex ">
+                <div style="width: 45px; height: 45px; overflow: hidden;" class="me-3">
+                  <a href="https://www.instagram.com/" target="_blank"><img src="images/media1.png" alt="instagram" class="object-fit-contain w-100 h-100"></a>
+                </div>
+                 <div style="width: 45px; height: 45px; overflow: hidden;" class="me-3">
+                  <a href="https://www.pinterest.com/" target="_blank"><img src="images/media2.png" alt="pinterest" class="object-fit-contain w-100 h-100"></a>
+                </div>
+                <div style="width: 45px; height: 45px; overflow: hidden;" class="me-3">
+                  <a href="https://www.tiktok.com/" target="_blank"><img src="images/media3.png" alt="tiktok" class="object-fit-contain w-100 h-100"></a>
+                </div>
+                <div style="width: 45px; height: 45px; overflow: hidden;" class="me-3">
+                  <a href="https://www.youtube.com/" target="_blank"><img src="images/media4.png" alt="youtube" class="object-fit-contain w-100 h-100"></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-md-4">
+              <h6 class="fw-bold mb-3">Useful Links</h6>
+              <ul class="list-unstyled">
+                <li><a href="index.html" class="footer-link">Home</a></li>
+                <li><a href="about.html" class="footer-link">About Us</a></li>
+                <li><a href="joinUs.html" class="footer-link">Join Us</a></li>
+                <li><a href="contactUs.html" class="footer-link">Contact Us</a></li>
+              </ul>
+            </div>
+
+            <!-- Training Links -->
+            <div class="col-md-4">
+              <h6 class="fw-bold mb-3">Training</h6>
+              <ul class="list-unstyled">
+                <li><a href="schedule.html" class="footer-link">Schedule</a></li>
+                <li><a href="coaches.html" class="footer-link">Coaches</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Divider -->
+          <hr class="border-secondary mt-4">
+
+          <!-- Bottom Note -->
+          <div class="text-center small ">
+            © 2025 NYP Badminton CCA Club
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+
+
+
+  </body>
+</html>

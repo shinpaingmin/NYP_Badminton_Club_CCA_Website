@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Announcements - NYP Badminton CCA Club</title>
+    <link rel="icon" href="images/icon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  
+  <body>
+    <div class="max-container">
+      <!-- Navbar -->
+      <div id="overlay"></div>
+      <div id="mobile-menu" class="mobile-main-menu">
+          <ul class="list-unstyled">
+              <li><a href="index.html" class="text-decoration-none">Home</a></li>
+              <li><a href="about.html" class="text-decoration-none">About Us</a></li>
+              <li><a href="schedule.html" class="text-decoration-none">Training Schedule</a></li>
+              <li><a href="coaches.html" class="text-decoration-none">Coaches</a></li>
+              <li><a href="announcements.html" class="text-decoration-none">Announcements</a></li>
+              <li><a href="achievements.html" class="text-decoration-none">Achievements</a></li>
+              <li><a href="contactUs.html" class="text-decoration-none">Contact Us</a></li>
+              <li class="ms-5"><a href="joinUs.html" class="text-decoration-none btn btn-dark text-white px-3 py-2">Join Us</a></li>
+          </ul>
+      </div>
+      <nav class="desktop-main-menu navBar" id="navbar">
+        <a href="index.html" class="logo">
+          <img src="images/logo.png" alt="logo" class="w-100 h-100 object-fit-cover">
+        </a>
+        <div class="nav-container">
+          <ul class="d-flex list-unstyled align-items-center">
+            <li class="ms-5"><a href="index.html" class="text-decoration-none ">Home</a></li>
+            <li class="ms-5"><a href="about.html" class="text-decoration-none ">About Us</a></li>
+            <li class="ms-5 dropdown">
+              <a class="text-decoration-none ">Training <i class="fa-solid fa-chevron-down dropdown-arrow"></i></a>
+              <ul class="list-unstyled dropdownMenu">
+                <li><a href="schedule.html" class="text-decoration-none ">Schedule</a></li>
+                <li><a href="coaches.html" class="text-decoration-none ">Coaches</a></li>
+              </ul>
+            </li>
+            <li class="ms-5 dropdown">
+              <a class="text-decoration-none ">News <i class="fa-solid fa-chevron-down dropdown-arrow"></i></a>
+              <ul class="list-unstyled dropdownMenu">
+                <li><a href="announcements.html" class="text-decoration-none ">Announcements</a></li>
+                <li><a href="achievements.html" class="text-decoration-none ">Achievements</a></li>
+              </ul>
+            </li>
+            <li class="ms-5"><a href="contactUs.html" class="text-decoration-none ">Contact Us</a></li>
+            <li class="ms-5"><a href="joinUs.html" class="text-decoration-none btn btn-dark text-white px-3 py-2">Join Us</a></li>
+          </ul>
+        </div>
+      </nav>
+      <div style="width: 100%; height: 100px; z-index: 9;" class="position-sticky top-0 left-0 bg-dark mobile-navbar"></div>
+      <a href="index.html" style="width: 120px; height: auto; position: fixed; top: 20px; left: 20px; z-index: 9;">
+          <img src="images/white-logo.png" alt="logo" class="w-100 h-100 object-fit-cover">
+      </a>
+      <!-- Hamburger Menu -->
+      <button id="menu-btn" class="hamburger" type="button">
+          <span class="hamburger-top"></span>
+          <span class="hamburger-middle"></span>
+          <span class="hamburger-bottom"></span>
+      </button>
+
+      <!-- Upcoming events section -->
+      <section class="upcoming-events py-md-5 pt-5">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold section-title">🏸 Upcoming Events</h2>
+                    <p class="section-subtitle text-muted">Don’t miss our exciting matches, tournaments, and activities.</p>
+                </div>
+
+                <div class="timeline-wrapper ">
+                    <div class="timeline-line">
+
+                    <!-- Event 1 -->
+                    <div class="event-row left">
+                        <div class="timeline-dot"></div>
+                        <!-- <div class="event-icon">📅</div> -->
+                        <div class="event-box py-5 ">
+                        <h4>20 Sep 2025</h4>
+                        <h3>Intra-School Games</h3>
+                        <p class="mt-3">📍 Indoor Hall — Friendly class vs class matches. Compete for the top spot!</p>
+                        </div>
+                    </div>
+
+                    <!-- Event 2 -->
+                    <div class="event-row right">
+                        <div class="timeline-dot"></div>
+                        <!-- <div class="event-icon">🤝</div> -->
+                        <div class="event-box py-5">
+                        <h4>27 Sep 2025</h4>
+                        <h3>CCA Bonding Day</h3>
+                        <p class="mt-3">📍 West Coast Park — A day of laughter, teamwork and outdoor challenges.</p>
+                        </div>
+                    </div>
+
+                    <!-- Event 3 -->
+                    <div class="event-row left">
+                        <div class="timeline-dot"></div>
+                        <!-- <div class="event-icon">📝</div> -->
+                        <div class="event-box py-5">
+                        <h4>4 Oct 2025</h4>
+                        <h3>Recruitment Tryouts</h3>
+                        <p class="mt-3">📍 Indoor Court A — Open for Sec 1–2. Experience our training sessions first-hand.</p>
+                        </div>
+                    </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- General Notice section  -->
+         <section class="general-notices py-5 mt-50">
+            <div class="container">
+                <div class=" text-center mb-4">
+                <h2 class="section-title fw-bold">📢 General Notices</h2>
+                <p class="section-subtitle text-muted">Important updates and announcements for all members.</p>
+                </div>
+
+                <div class="table-responsive">
+                <table class="table table-striped table-hover align-middle ">
+                    <thead class="table-dark">
+                    <tr>
+                        <th class="py-3">Notice</th>
+                        <th class="py-3">Details</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td class="py-3">📅 Training Schedule Change</td>
+                        <td class="py-3">Friday’s training moved to Saturday (3:00 PM – 5:00 PM) due to hall maintenance.</td>
+                    </tr>
+                    <tr>
+                        <td class="py-3">🚫 No Training – Public Holiday</td>
+                        <td class="py-3">No sessions on 25th December for Christmas holiday.</td>
+                    </tr>
+                    <tr>
+                        <td class="py-3">🔄 Court Relocation</td>
+                        <td class="py-3">Wednesday training will be at Court B instead of Court A for the next two weeks.</td>
+                    </tr>
+                    <tr>
+                        <td class="py-3">📝 Membership Renewal</td>
+                        <td class="py-3">Reminder: Please renew your club membership by 30th September 2025.</td>
+                    </tr>
+                    <tr>
+                        <td class="py-3">🎽 Uniform Collection</td>
+                        <td class="py-3">New uniforms will be distributed on 12th October during training.</td>
+                    </tr>
+                    <tr>
+                        <td class="py-3">📌 Equipment Check</td>
+                        <td class="py-3">All members must ensure rackets are strung and ready before the next tournament.</td>
+                    </tr>
+                    </tbody>
+                </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Match Results section -->
+        <section class="annc-section py-5 mt-50" id="match-results">
+            <div class="container">
+                <div class="text-center mb-4">
+                <h2 class="section-title fw-bold">🎯 Match Results</h2>
+                <p class="section-subtitle text-muted">Quick summaries of our recent games.</p>
+                </div>
+
+                <div class="table-responsive">
+                <table class="table annc-table align-middle">
+                    <thead>
+                    <tr>
+                        <th class="py-3">Date</th>
+                        <th class="py-3">Opponent</th>
+                        <th class="py-3">Category</th>
+                        <th class="py-3">Score</th>
+                        <th class="py-3">Highlights</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td class="py-3">05 Aug 2025</td>
+                        <td class="py-3">Riverside Sec</td>
+                        <td class="py-3">Boys Team</td>
+                        <td class="py-3"><span class="badge bg-success">W 4–1</span></td>
+                        <td class="py-3">Captain Ethan won decisive singles in straight sets.</td>
+                    </tr>
+                    <tr>
+                        <td class="py-3">19 Jul 2025</td>
+                        <td class="py-3">Northview Sec</td>
+                        <td class="py-3">Girls Team</td>
+                        <td class="py-3"><span class="badge bg-success">W 3–2</span></td>
+                        <td class="py-3">Doubles pair Chloe & Siti sealed the tie.</td>
+                    </tr>
+                    <tr>
+                        <td class="py-3">03 Jul 2025</td>
+                        <td class="py-3">Lakewood Sec</td>
+                        <td class="py-3">Mixed</td>
+                        <td class="py-3"><span class="badge bg-danger">L 2–3</span></td>
+                        <td class="py-3">Great fight—two matches went to rubber games.</td>
+                    </tr>
+                    </tbody>
+                </table>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Special Highlights section -->
+        <section class="annc-section py-5 mt-50" id="special-highlights">
+        <div class="container">
+            <div class="text-center mb-4">
+            <h2 class="section-title fw-bold">✨ Special Highlights</h2>
+            <p class="section-subtitle text-muted">Shoutouts & proud moments.</p>
+            </div>
+
+            <div class="table-responsive">
+            <table class="table annc-table align-middle">
+                <thead>
+                <tr>
+                    <th class="py-3">Highlight</th>
+                    <th class="py-3">Who</th>
+                    <th class="py-3">Notes</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td class="py-3">Member of the Month</td>
+                    <td class="py-3">Ryan Goh (Y2)</td>
+                    <td class="py-3">Outstanding attendance and leadership in doubles drills.</td>
+                </tr>
+                <tr>
+                    <td class="py-3">Spirit Award</td>
+                    <td class="py-3">Sophia Tan (Y1)</td>
+                    <td class="py-3">Encouraged new members & helped at CCA booth.</td>
+                </tr>
+                <tr>
+                    <td class="py-3">Coach’s Pick</td>
+                    <td class="py-3">Marcus Lee (Y3)</td>
+                    <td class="py-3">Most improved footwork—keep it up!</td>
+                </tr>
+                </tbody>
+            </table>
+            </div>
+        </div>
+        </section>
+
+        <!-- Registration deadlines section -->
+        <section class="annc-section py-5 mt-50" id="registration-deadlines">
+        <div class="container">
+            <div class="text-center mb-4">
+            <h2 class="section-title fw-bold">📝 Registration Deadlines</h2>
+            <p class="section-subtitle text-muted">Sign‑ups, trials, and forms.</p>
+            </div>
+
+            <div class="table-responsive">
+            <table class="table annc-table align-middle">
+                <thead>
+                <tr>
+                    <th class="py-3">Item</th>
+                    <th class="py-3">Due Date</th>
+                    <th class="py-3">How to Submit</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td class="py-3">New Member Sign‑Up (Term 4)</td>
+                    <td class="py-3">12 Sep 2025</td>
+                    <td class="py-3"><a href="joinUs.html" class="link-primary">Join Us page</a> → submit form</td>
+                </tr>
+                <tr>
+                    <td class="py-3">Competition Consent Form</td>
+                    <td class="py-3">26 Aug 2025</td>
+                    <td class="py-3">Return signed form to Coach Tan (hard copy) or upload to portal.</td>
+                </tr>
+                <tr>
+                    <td class="py-3">CCA Fair Volunteer List</td>
+                    <td class="py-3">30 Aug 2025</td>
+                    <td class="py-3">Class reps to submit names via Google Sheet (sent on WhatsApp).</td>
+                </tr>
+                </tbody>
+            </table>
+            </div>
+        </div>
+        </section>
+
+
+      <!-- Footer  -->
+      <footer class="bg-dark text-light pt-5 pb-4 mt-100">
+        <div class="container">
+          <div class="row g-4">
+
+            <!-- Tagline Section -->
+            <div class="col-md-4">
+              <h5 class="fw-bold mb-4">Follow Us on Social Media!</h5>
+              <div class="d-flex ">
+                <div style="width: 45px; height: 45px; overflow: hidden;" class="me-3">
+                  <a href="https://www.instagram.com/" target="_blank"><img src="images/media1.png" alt="instagram" class="object-fit-contain w-100 h-100"></a>
+                </div>
+                 <div style="width: 45px; height: 45px; overflow: hidden;" class="me-3">
+                  <a href="https://www.pinterest.com/" target="_blank"><img src="images/media2.png" alt="pinterest" class="object-fit-contain w-100 h-100"></a>
+                </div>
+                <div style="width: 45px; height: 45px; overflow: hidden;" class="me-3">
+                  <a href="https://www.tiktok.com/" target="_blank"><img src="images/media3.png" alt="tiktok" class="object-fit-contain w-100 h-100"></a>
+                </div>
+                <div style="width: 45px; height: 45px; overflow: hidden;" class="me-3">
+                  <a href="https://www.youtube.com/" target="_blank"><img src="images/media4.png" alt="youtube" class="object-fit-contain w-100 h-100"></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-md-4">
+              <h6 class="fw-bold mb-3">Useful Links</h6>
+              <ul class="list-unstyled">
+                <li><a href="index.html" class="footer-link">Home</a></li>
+                <li><a href="about.html" class="footer-link">About Us</a></li>
+                <li><a href="joinUs.html" class="footer-link">Join Us</a></li>
+                <li><a href="contactUs.html" class="footer-link">Contact Us</a></li>
+              </ul>
+            </div>
+
+            <!-- Training Links -->
+            <div class="col-md-4">
+              <h6 class="fw-bold mb-3">Training</h6>
+              <ul class="list-unstyled">
+                <li><a href="schedule.html" class="footer-link">Schedule</a></li>
+                <li><a href="coaches.html" class="footer-link">Coaches</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Divider -->
+          <hr class="border-secondary mt-4">
+
+          <!-- Bottom Note -->
+          <div class="text-center small ">
+            © 2025 NYP Badminton CCA Club
+          </div>
+        </div>
+      </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+
+  </body>
+</html>
